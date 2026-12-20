@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "value": [
+  {
+   "UrlName": "2026-DON634",
+   "Summary": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including five deaths, in Jagtial and Karimnagar districts, Telangana State. All seven cases were adults and predominantly presented with neurological symptoms. \r\nPreliminary investigations suggest a potential common exposure through consumption of locally produced palm wine; the source of infection remains under investigation.\r\nNational and state health authorities have initiated outbreak investigation, contact tracing, enhanced surveillance, laboratory testing, infection prevention and control measures, and community risk communication. \r\nSince 2018, India has reported NiV outbreaks in Kerala and West Bengal States. The most recent outbreak preceding the current event was reported in Kerala State in June 2026.\r\nFor some people, Nipah virus infection may be asymptomatic. However, most people develop a fever, and symptoms involving the brain and/or the lungs. Severe disease is particularly associated with people presenting with neurological symptoms, with progression to brain swelling (encephalitis) and, frequently, death.\r\nPrevention of NiV infection relies on reducing exposure to infected animals and potentially contaminated foods, preventing transmission between people, early detection, and appropriate supportive care.\r\nBased on current evidence, characterized by rare outbreaks, limited human-to-human transmission, no sustained global spread, and improving response capacities, the overall global public health risk posed by this current NiV outbreak is assessed as low.",
+   "PublicationDateAndTime": "2026-12-19T19:00:00Z",
+   "Title": "Nipah virus infection-India"
+  },
   {
    "UrlName": "2026-DON633",
    "Summary": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to 27 October. Viral genomes from the five cases were very closely related and contained genetic markers consistent with prior human-to-human transmission. Epidemiological and genomic findings suggest a common exposure context.\r\nMpox is a viral illness that can cause a painful rash, enlarged lymph nodes, fever, aches and fatigue. Historically, mpox was predominantly associated with zoonotic transmission in tropical rainforest regions of Central, East and West Africa, with occasional cases exported to other regions. Since May 2022, sustained human-to-human spread has been documented in multiple regions, primarily through sexual contact.\r\n This represents the first detection of mpox clade Ia in Germany and the third in Europe. It is the first documented outbreak of clade Ia mpox outside Africa involving community transmission, and the first mpox outbreak in Europe likely transmitted through heterosexual contact.\r\nAs of 16 December 2026, no further suspected cases had been identified, and no secondary cases had been reported among identified close contacts. However, additional infections cannot be ruled out, and the source of transmission remain uncertain. WHO assesses the public health risk associated with this event as moderate among populations with increased exposure risk, and low for others at regional and global levels.",
    "PublicationDateAndTime": "2026-12-18T19:00:00Z",
-   "Title": "Mpox clade Ia, Germany"
+   "Title": "Mpox clade Ia-Germany"
   },
   {
    "UrlName": "2026-DON637",
@@ -594,12 +600,6 @@
    "Summary": "On 26 August 2024, the International Health Regulations (IHR) National Focal Point (NFP) for Ghana notified the World Health Organization (WHO) regarding the country's first reported human case of infection with a zoonotic (animal) influenza virus. Subsequent laboratory tests confirmed the presence of the avian influenza A(H9N2) virus. According to epidemiological investigations, the patient, under five years old, had no known history of exposure to poultry or any sick person with similar symptoms prior to the onset of symptoms.\r\nThe Ghanaian government has implemented a series of measures aimed at monitoring, preventing, and controlling the situation.\r\nAccording to the IHR (2005), a human infection caused by a novel influenza A virus subtype is an event that has the potential for high public health impact and must be notified to the WHO. Based on currently available information, WHO assesses the current risk to the general population posed by A(H9N2) viruses as low, but is continuing to monitor these viruses and the situation globally.",
    "PublicationDateAndTime": "2024-09-20T18:00:00Z",
    "Title": "Avian Influenza A(H9N2)"
-  },
-  {
-   "UrlName": "2024-DON532",
-   "Summary": "On 19 August 2024, the Viet Nam National Focal Point (NFP) for International Health Regulations (IHR) notified the World Health Organization (WHO) of a laboratory-confirmed human case of infection with swine-origin influenza A(H1N1) variant (v) virus, in the province of Son La, a northern mountainous province in Viet Nam bordering the Lao People's Democratic Republic. \r\nThis is the first-ever reported human infection caused by influenza A(H1N1)v virus in Viet Nam. The source of exposure to the virus is currently unknown. \r\nAccording to the International Health Regulations (IHR) 2005, a human infection caused by a novel influenza A virus subtype is an event that has the potential for high public health impact and must be notified to WHO. Based on the currently available information, WHO assesses the current risk to the general population posed by this virus as low. WHO continues to stress the importance of global surveillance to detect virological, epidemiological and clinical changes associated with circulating influenza viruses that may affect human (or animal) health, and timely virus sharing for risk assessment.",
-   "PublicationDateAndTime": "2024-09-04T12:39:30Z",
-   "Title": "Influenza A(H1N1) variant virus – Viet Nam"
   }
  ]
 }
